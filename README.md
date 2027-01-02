@@ -23,7 +23,7 @@ A beginner-friendly Dice Rolling Simulator built using Python.
 2. Open the project in VS Code.
 3. Run the following command:
 
-python 1st_project.py
+python-dice-rolling-simulator.py
 
 ## Author
 Himanshu Bhatt
